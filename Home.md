@@ -1,9 +1,10 @@
-Welcome to the Platzi-master-backend-poblacion wiki!
+## Welcome to the Platzi-master-backend-poblacion wiki!
 
-* Pre-configuración
+* ### Pre-configuración:
+
      Hay que llenar el archivo .env con las variables necesarias para poder hacer las conexiones.
 
-* Flujo de peticiones:
+* ### Flujo de peticiones:
 
      index.js > router > controller > lib/db
      
